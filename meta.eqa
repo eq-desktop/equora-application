@@ -1,0 +1,17 @@
+APP_NAME="app"
+APP_GENERIC_NAME="app"
+APP_DISPLAY_NAME="App"
+APP_DESCRIPTION="App"
+APP_VERSION="1.0.0"
+APP_KEYWORDS="equora"
+ICON_PATH="media/icon.svg"
+
+
+APP_DIR="/usr/share/$APP_NAME"
+SRC_DIR="src"
+BIN_PATH="/usr/bin/$APP_NAME"
+LAUNCH_TOOL="qml-qt6"
+FALLBACK_LAUNCH_TOOL="qml"
+
+QML_ENTRY="Main.qml"
+DESKTOP_FILE="/usr/share/applications/$APP_NAME.desktop"
